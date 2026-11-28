@@ -1,0 +1,16 @@
+{
+  "name": "formation-vuejs-avance-tp",
+  "private": true,
+  "description": "Formation Vue.js 3 avancé : points de départ des travaux pratiques « Gestion de demandes »",
+  "type": "module",
+  "engines": {
+    "node": ">=22.22"
+  },
+  "workspaces": [
+    "tp/*/*"
+  ],
+  "overrides": {
+    "@gouvfr/dsfr": "~1.14.4",
+    "typescript": "~6.0.3"
+  }
+}
