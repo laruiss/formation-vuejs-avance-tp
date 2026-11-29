@@ -18,11 +18,12 @@ npm install
 Puis, pour chaque exercice, depuis la racine, avec le numéro de l'étape :
 
 ```bash
-npm run dev:03     # l'application de l'étape 03
-npm run test:03    # ses tests, dans l'interface web de Vitest (adresse affichée dans le terminal)
+npm run dev:03       # l'application de l'étape 03
+npm run test:03      # ses tests, relancés à chaque sauvegarde
+npm run test-ui:03   # ses tests, dans l'interface web de Vitest (adresse affichée dans le terminal)
 ```
 
-Gardez deux terminaux ouverts : un pour `dev`, un pour `test`. Les commandes longues des slides (`npm run test:ui -w tp/<étape>/depart`) font exactement la même chose.
+Gardez deux terminaux ouverts : un pour `dev`, un pour `test` (ou `test-ui`). La commande longue des slides, `npm run test:ui -w tp/<étape>/depart`, est équivalente à `test-ui:<étape>`.
 
 ## Les étapes
 
@@ -41,6 +42,6 @@ Gardez deux terminaux ouverts : un pour `dev`, un pour `test`. Les commandes lon
 | 5 | `dev:11` | `tp/etape-11-perf-build/depart` | performance, build, image Docker |
 | 5 | `dev:projet-final` | `tp/projet-final/depart` | projet final : des commentaires sur une demande (énoncé dans son `README.md`) |
 
-Pour les tests, remplacez `dev:` par `test:` (par exemple `test:08-ky`).
+Pour les tests, remplacez `dev:` par `test:` ou `test-ui:` (par exemple `test-ui:08-ky`).
 
 Chaque étape repart de la solution de la précédente : si vous n'avez pas fini un exercice, passez simplement au dossier suivant.
