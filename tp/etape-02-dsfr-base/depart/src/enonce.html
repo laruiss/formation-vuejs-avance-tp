@@ -1,0 +1,33 @@
+<p>Jour 2, chapitres « VueDsfr dans l'application », « Les composants DSFR de base », « Accessibilité et RGAA ».</p>
+<h2>Exercice 4 : des icônes hors ligne</h2>
+<p>Durée : 20 min</p>
+<ol>
+<li>Dans <code>icones.source.mjs</code> (TODO 1) : ajouter <code>folder-line</code>, <code>calendar-line</code> et <code>file-list-3-line</code></li>
+<li>Générer la collection : <code>npm run icones -w tp/etape-02-dsfr-base/depart</code> (ignorer le message d'ESLint)</li>
+<li>Dans <code>src/main.ts</code> (TODO 1, suite) : installer <code>createVueDsfrIconPlugin</code> avec <code>preferOffline: true</code></li>
+<li>Ouvrir <code>src/icones.ts</code> : repérer les noms générés (<code>ri.folderLine</code>…)</li>
+</ol>
+<p>Les icônes serviront dans la page de détail (exercice 5).</p>
+<h2>Exercice 5 : la liste et le détail</h2>
+<p>Durée : 1 h 30</p>
+<ol>
+<li><code>src/modules/demandes/StatutBadge.vue</code> (TODO 2) : un type DSFR par statut</li>
+<li><code>src/router/index.ts</code> et <code>src/views/DemandeView.vue</code> (TODO 3) : route <code>demande</code>, page de détail avec badge, liste de définitions, icônes de l'exercice 4 et encadré stylé avec des tokens</li>
+<li><code>src/views/AccueilView.vue</code> (TODO 4) : la liste devient un <code>DsfrDataTable</code>, titres en liens vers le détail</li>
+</ol>
+<p>Validez avec <code>npm run test:ui -w tp/etape-02-dsfr-base/depart</code>, puis <strong>au clavier</strong> dans le navigateur.</p>
+<h2>Exercice 6 : erreurs accessibles et audit</h2>
+<p>Durée : 45 min</p>
+<ol>
+<li><code>src/views/DemandeView.vue</code> (TODO 5) : un titre et une explication pour une demande introuvable (404) ou interdite (403)</li>
+<li>Parcourir la liste puis le détail <strong>au clavier</strong> : ordre, focus visible, tout est atteignable</li>
+<li>Écouter les deux pages avec un <strong>lecteur d'écran</strong> ; noter ce qui est mal annoncé</li>
+<li>Passer <strong>axe DevTools</strong> ou <strong>WAVE</strong> sur les deux pages ; corriger ce qui relève de notre code</li>
+</ol>
+<p>Testez les erreurs avec <code>/demandes/999</code> et <code>/demandes/3</code>.</p>
+<h2>Lancer l'étape</h2>
+<p>Depuis la racine du dépôt :</p>
+<pre><code class="language-bash">npm run dev     -w tp/etape-02-dsfr-base/depart   # l'application
+npm run test:ui -w tp/etape-02-dsfr-base/depart   # les tests, dans l'interface web de Vitest
+</code></pre>
+<p>Dans le dépôt des points de départ, les raccourcis <code>npm run dev:02</code> et <code>npm run test:02</code> font la même chose.</p>

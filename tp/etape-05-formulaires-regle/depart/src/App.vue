@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import EnonceEtape from './EnonceEtape.vue' // bouton « Énoncé » de l'étape (npm run enonces)
 import { ref } from 'vue'
 import type { DsfrFooterLinkProps, DsfrNavigationMenuLinkProps } from '@gouvminint/vue-dsfr'
 import { ParametresAffichage } from '@/modules/preferences'
@@ -52,4 +53,6 @@ const LIENS_PIED: DsfrFooterLinkProps[] = [
   />
   <ParametresAffichage v-model:ouverte="parametresOuverts" />
   <!-- #endregion pied -->
+
+  <EnonceEtape />
 </template>

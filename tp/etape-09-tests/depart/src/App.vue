@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import EnonceEtape from './EnonceEtape.vue' // bouton « Énoncé » de l'étape (npm run enonces)
 import { computed, onBeforeUnmount, ref } from 'vue'
 import { storeToRefs } from 'pinia'
 import { useRouter } from 'vue-router'
@@ -102,4 +103,6 @@ const LIENS_PIED: DsfrFooterLinkProps[] = [
   />
   <ParametresAffichage v-model:ouverte="parametresOuverts" />
   <!-- #endregion pied -->
+
+  <EnonceEtape />
 </template>

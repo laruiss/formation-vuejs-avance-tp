@@ -1,0 +1,16 @@
+<p>Jour 3, chapitre « Composants métiers réutilisables ».</p>
+<h2>Exercice 8 : trois composants métiers</h2>
+<p>Durée : 1 h 15</p>
+<ol>
+<li><code>src/modules/commun/TableauDonnees.vue</code> (TODO 1) : générique, <code>defineProps</code>, <code>defineSlots</code>, adaptation à <code>DsfrDataTable</code></li>
+<li><code>src/modules/demandes/FiltreDemandes.vue</code> (TODO 2) : <code>v-model:statut</code> et <code>v-model:recherche</code></li>
+<li><code>src/modules/preferences/ParametresAffichage.vue</code> (TODO 3) : modale téléportée, <code>useScheme</code>, <code>scheme.min.css</code></li>
+<li><code>src/views/DemandesView.vue</code> (TODO 4) : utiliser le filtre et le tableau générique</li>
+</ol>
+<p>Validez avec <code>npm run test:ui -w tp/etape-04-composants-metiers/depart</code>.</p>
+<h2>Lancer l'étape</h2>
+<p>Depuis la racine du dépôt :</p>
+<pre><code class="language-bash">npm run dev     -w tp/etape-04-composants-metiers/depart   # l'application
+npm run test:ui -w tp/etape-04-composants-metiers/depart   # les tests, dans l'interface web de Vitest
+</code></pre>
+<p>Dans le dépôt des points de départ, les raccourcis <code>npm run dev:04</code> et <code>npm run test:04</code> font la même chose.</p>

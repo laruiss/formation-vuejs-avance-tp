@@ -1,0 +1,15 @@
+<p>Jour 5, chapitre « Audit d'accessibilité RGAA ».</p>
+<h2>Exercice 14 : auditer, puis corriger</h2>
+<p>Durée : 40 min</p>
+<ol>
+<li><code>AUDIT.md</code> : remplir les colonnes « Constat » et « Correction », avec les outils de la grille</li>
+<li>Corriger l'application, critère par critère</li>
+<li><code>npm run test:ui -w tp/etape-10-audit-rgaa/depart</code> : le test axe et les tests existants passent au vert</li>
+</ol>
+<p>Puis vérifier dans le navigateur ce que les tests ne voient pas : langue, contraste, focus, titre de l'onglet.</p>
+<h2>Lancer l'étape</h2>
+<p>Depuis la racine du dépôt :</p>
+<pre><code class="language-bash">npm run dev     -w tp/etape-10-audit-rgaa/depart   # l'application
+npm run test:ui -w tp/etape-10-audit-rgaa/depart   # les tests, dans l'interface web de Vitest
+</code></pre>
+<p>Dans le dépôt des points de départ, les raccourcis <code>npm run dev:10</code> et <code>npm run test:10</code> font la même chose.</p>

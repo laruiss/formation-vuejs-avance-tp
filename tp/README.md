@@ -29,7 +29,7 @@ Raccourcis depuis la racine, avec le numéro de l'étape : `npm run dev:03` et `
 
 L'adresse de l'application s'affiche dans le terminal (`Local: http://localhost:5173/`). Si une autre application occupe déjà ce port, Vite prend le suivant (5174…). Fiez-vous à l'adresse affichée.
 
-Vous travaillez dans `tp/<étape>/depart/src`. La solution d'une étape est donnée par le dossier `depart` de l'étape suivante.
+L'énoncé de l'étape est dans `tp/<étape>/depart/README.md`, et dans l'application, derrière le bouton « Énoncé » en bas à droite. Vous travaillez dans `tp/<étape>/depart/src`. La solution d'une étape est donnée par le dossier `depart` de l'étape suivante.
 
 ### Si vous prenez du retard
 

@@ -1,0 +1,15 @@
+<p>Jour 5, chapitre « Tests de composants et de composables ».</p>
+<h2>Exercice 13 : écrire les tests</h2>
+<p>Durée : 40 min</p>
+<ol>
+<li><code>src/views/ValidationView.test.ts</code> (TODO 1) : la vue avec un faux contrat (succès, liste vide, erreur puis succès)</li>
+<li><code>src/views/InscriptionView.test.ts</code> (TODO 2) : les interactions (premier blur, envoi, refus de l'API)</li>
+<li><code>src/modules/demandes/store.utilisateur.test.ts</code> (TODO 3) : le store quand l'utilisateur change</li>
+</ol>
+<p>Les outils sont dans <code>src/test-composant.ts</code>. Lancez <code>npm run test:ui -w tp/etape-09-tests/depart</code>, puis cassez le code : vos tests doivent échouer.</p>
+<h2>Lancer l'étape</h2>
+<p>Depuis la racine du dépôt :</p>
+<pre><code class="language-bash">npm run dev     -w tp/etape-09-tests/depart   # l'application
+npm run test:ui -w tp/etape-09-tests/depart   # les tests, dans l'interface web de Vitest
+</code></pre>
+<p>Dans le dépôt des points de départ, les raccourcis <code>npm run dev:09</code> et <code>npm run test:09</code> font la même chose.</p>

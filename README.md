@@ -26,6 +26,8 @@ Gardez deux terminaux ouverts : un pour `dev`, un pour `test`. Les commandes lon
 
 ## Les étapes
 
+L'énoncé de chaque étape est dans le `README.md` de son dossier, et dans l'application, derrière le bouton « Énoncé » en bas à droite.
+
 | Jour | Scripts | Dossier | Sujet |
 | --- | --- | --- | --- |
 | 1 | `dev:01` | `tp/etape-01-architecture/depart` | modules, composable, store Pinia, contrat d'authentification |

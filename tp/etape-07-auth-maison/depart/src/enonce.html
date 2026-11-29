@@ -1,0 +1,15 @@
+<p>Jour 4, chapitre « Authentification maison ».</p>
+<h2>Exercice 11 : l'authentification maison</h2>
+<p>Durée : 1 h 30</p>
+<ol>
+<li><code>src/modules/auth/auth-maison.ts</code> (TODO 1) : <code>rafraichir()</code>, puis le rejeu sur 401 dans <code>requete()</code></li>
+<li><code>src/router/index.ts</code> (TODO 2) : le guard <code>beforeEach</code> (connexion, rôles)</li>
+<li><code>src/views/ConnexionView.vue</code> (TODO 3) : la connexion et la redirection vers la page demandée</li>
+</ol>
+<p>Validez avec <code>npm run test:ui -w tp/etape-07-auth-maison/depart</code>, puis dans le navigateur : rechargement, <code>apiSimulee.expirerJetons()</code>.</p>
+<h2>Lancer l'étape</h2>
+<p>Depuis la racine du dépôt :</p>
+<pre><code class="language-bash">npm run dev     -w tp/etape-07-auth-maison/depart   # l'application
+npm run test:ui -w tp/etape-07-auth-maison/depart   # les tests, dans l'interface web de Vitest
+</code></pre>
+<p>Dans le dépôt des points de départ, les raccourcis <code>npm run dev:07</code> et <code>npm run test:07</code> font la même chose.</p>

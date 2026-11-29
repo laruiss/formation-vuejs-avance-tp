@@ -1,0 +1,15 @@
+<p>Jour 4 bis, chapitre « Migrer vers ky ».</p>
+<h2>Exercice 12 : passer à ky</h2>
+<p>Durée : 1 h 30</p>
+<ol>
+<li><code>src/modules/auth/auth-ky.ts</code> : les deux instances <code>ky.create()</code> (TODO 1), puis les hooks de <code>api</code> (TODO 2)</li>
+<li>Même fichier : le contrat, en reprenant l'état et <code>rafraichir()</code> d'<code>auth-maison.ts</code> (TODO 3)</li>
+<li><code>src/modules/auth/index.ts</code> : changer <strong>une</strong> ligne pour utiliser <code>creerAuthKy</code></li>
+</ol>
+<p>Validez avec <code>npm run test:ui -w tp/etape-08-auth-ky/depart</code> : tout passe avant, tout doit passer après.</p>
+<h2>Lancer l'étape</h2>
+<p>Depuis la racine du dépôt :</p>
+<pre><code class="language-bash">npm run dev     -w tp/etape-08-auth-ky/depart   # l'application
+npm run test:ui -w tp/etape-08-auth-ky/depart   # les tests, dans l'interface web de Vitest
+</code></pre>
+<p>Dans le dépôt des points de départ, les raccourcis <code>npm run dev:08-ky</code> et <code>npm run test:08-ky</code> font la même chose.</p>

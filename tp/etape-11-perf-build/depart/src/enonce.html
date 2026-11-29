@@ -1,0 +1,15 @@
+<p>Jour 5, chapitre « Build et déploiement ».</p>
+<h2>Exercice 15 : alléger, construire, déployer</h2>
+<p>Durée : 40 min</p>
+<ol>
+<li><code>vite.config.ts</code> (TODO 1) : mesurer (<code>npm run analyse</code>), puis alléger le CSS</li>
+<li><code>src/mocks/browser.ts</code> (TODO 2) : l'API simulée en développement et dans <code>npm run build:demo</code> seulement</li>
+<li><code>nginx.conf</code> (TODO 3) : le repli sur <code>index.html</code>, puis <code>docker build</code> et <code>docker run</code></li>
+</ol>
+<p>Validez en mesurant : taille du CSS, contenu de <code>dist/</code>, rechargement de <code>http://localhost:8080/demandes/1</code>.</p>
+<h2>Lancer l'étape</h2>
+<p>Depuis la racine du dépôt :</p>
+<pre><code class="language-bash">npm run dev     -w tp/etape-11-perf-build/depart   # l'application
+npm run test:ui -w tp/etape-11-perf-build/depart   # les tests, dans l'interface web de Vitest
+</code></pre>
+<p>Dans le dépôt des points de départ, les raccourcis <code>npm run dev:11</code> et <code>npm run test:11</code> font la même chose.</p>

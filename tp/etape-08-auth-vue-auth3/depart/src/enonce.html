@@ -1,0 +1,15 @@
+<p>Jour 4, chapitre « Migrer vers vue-auth3 ».</p>
+<h2>Exercice 12 : passer à vue-auth3</h2>
+<p>Durée : 1 h 30</p>
+<ol>
+<li><code>src/modules/auth/auth-vue-auth3.ts</code> : les drivers HTTP et d'auth (TODO 1)</li>
+<li>Même fichier : <code>createAuth</code> et ses options (TODO 2), puis le contrat (TODO 3)</li>
+<li><code>src/modules/auth/index.ts</code> : changer <strong>une</strong> ligne pour utiliser <code>creerAuthVueAuth3</code></li>
+</ol>
+<p>Validez avec <code>npm run test:ui -w tp/etape-08-auth-vue-auth3/depart</code> : tout passe avant, tout doit passer après.</p>
+<h2>Lancer l'étape</h2>
+<p>Depuis la racine du dépôt :</p>
+<pre><code class="language-bash">npm run dev     -w tp/etape-08-auth-vue-auth3/depart   # l'application
+npm run test:ui -w tp/etape-08-auth-vue-auth3/depart   # les tests, dans l'interface web de Vitest
+</code></pre>
+<p>Dans le dépôt des points de départ, les raccourcis <code>npm run dev:08-vue-auth3</code> et <code>npm run test:08-vue-auth3</code> font la même chose.</p>

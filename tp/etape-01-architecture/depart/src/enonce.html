@@ -1,0 +1,34 @@
+<p>Jour 1, chapitres « Composition API avancée », « Architecture d'un projet à grande échelle », « Pinia avancé ».</p>
+<h2>Exercice 1 : le composable <code>useRequete</code></h2>
+<p>Durée : 45 min</p>
+<p>Dans <code>src/modules/commun/useRequete.ts</code> (TODO 1) :</p>
+<ol>
+<li><code>recharger()</code> : gérer <code>chargement</code>, <code>donnees</code> et <code>erreur</code></li>
+<li>Annuler l'appel précédent : une réponse périmée n'écrase jamais une plus récente</li>
+<li>Relancer automatiquement quand <code>parametres</code> change (<code>watch</code> + <code>toValue</code>)</li>
+<li>Annuler l'appel en cours quand le scope est détruit</li>
+</ol>
+<p>Validez avec <code>npm run test:ui -w tp/etape-01-architecture/depart -- useRequete</code>.</p>
+<h2>Exercice 2 : <code>useAuth()</code> avec <code>inject</code></h2>
+<p>Durée : 20 min</p>
+<p>Dans <code>src/modules/auth/contrat.ts</code> (TODO 2) :</p>
+<ol>
+<li>Récupérer l'implémentation fournie par l'application avec <code>inject(CLE_AUTH)</code></li>
+<li>Si rien n'a été fourni, lever une erreur qui explique quoi ajouter dans <code>main.ts</code></li>
+<li>Repérer dans <code>main.ts</code> la ligne qui choisit l'implémentation</li>
+</ol>
+<p>Validez avec <code>npm run test:ui -w tp/etape-01-architecture/depart -- contrat</code>.</p>
+<h2>Exercice 3 : un plugin de persistance</h2>
+<p>Durée : 40 min</p>
+<ol>
+<li>Dans <code>src/plugins/persistance.ts</code> (TODO 3) : restaurer l'état au démarrage, sauvegarder les clés listées à chaque changement, ignorer une sauvegarde illisible</li>
+<li>Dans <code>src/modules/preferences/store.ts</code> (TODO 3 bis) : rendre <code>filtreStatut</code> et <code>affichageCompact</code> persistants</li>
+<li>Vérifier dans le navigateur : choisir un filtre, recharger la page</li>
+</ol>
+<p>Validez avec <code>npm run test:ui -w tp/etape-01-architecture/depart</code>. <strong>Tous</strong> les tests doivent passer.</p>
+<h2>Lancer l'étape</h2>
+<p>Depuis la racine du dépôt :</p>
+<pre><code class="language-bash">npm run dev     -w tp/etape-01-architecture/depart   # l'application
+npm run test:ui -w tp/etape-01-architecture/depart   # les tests, dans l'interface web de Vitest
+</code></pre>
+<p>Dans le dépôt des points de départ, les raccourcis <code>npm run dev:01</code> et <code>npm run test:01</code> font la même chose.</p>
