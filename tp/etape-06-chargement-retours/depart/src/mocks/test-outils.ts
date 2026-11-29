@@ -1,5 +1,5 @@
 // Aides pour tester l'API simulée (et, plus tard, le code qui l'appelle).
-import type { ReponseJetons } from '@/modules/auth/types'
+import type { ReponseJetons } from '@/modules/auth'
 
 export const json = { 'Content-Type': 'application/json' }
 

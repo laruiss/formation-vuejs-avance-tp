@@ -3,4 +3,4 @@ export { CLE_AUTH, useAuth, type ContratAuth, type ImplementationAuth } from './
 // L'implémentation retenue. TODO (exercice 12) : passer à vue-auth3 en changeant cette ligne :
 // export { creerAuthVueAuth3 as creerAuth } from './auth-vue-auth3'
 export { creerAuthMaison as creerAuth } from './auth-maison'
-export type { Role, Utilisateur, ReponseJetons } from './types'
+export type { Role, Utilisateur, ReponseJetons, CodeErreurAuth } from './types'

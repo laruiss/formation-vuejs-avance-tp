@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import type { ReponseJetons } from '@/modules/auth/types'
+import type { ReponseJetons } from '@/modules/auth'
 import { configurerApiSimulee, expirerJetons } from './db'
 import { bearer, connecter, connecterAdmin, connecterAgent, json } from './test-outils'
 

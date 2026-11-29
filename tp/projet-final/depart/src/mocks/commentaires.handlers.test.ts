@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import type { Commentaire } from '@/modules/commentaires/types'
+import type { Commentaire } from '@/modules/commentaires'
 import { bearer, connecterAdmin, connecterAgent, connecter, json } from './test-outils'
 
 const ajouter = (jeton: string, id: number, texte: unknown) =>

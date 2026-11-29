@@ -3,7 +3,7 @@
 // L'import le rend « module » : sans import ni export, declare module REMPLACERAIT les types de vue-router.
 
 // #region route-meta
-import type { Role } from '@/modules/auth/types'
+import type { Role } from '@/modules/auth'
 
 declare module 'vue-router' {
   interface RouteMeta {

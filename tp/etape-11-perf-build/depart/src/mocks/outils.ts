@@ -1,6 +1,6 @@
 import { HttpResponse } from 'msw/http'
 import { delay } from 'msw/utils/delay'
-import type { CodeErreurAuth, ReponseJetons, Utilisateur } from '@/modules/auth/types'
+import type { CodeErreurAuth, ReponseJetons, Utilisateur } from '@/modules/auth'
 import { db, sansMotDePasse } from './db'
 
 /**

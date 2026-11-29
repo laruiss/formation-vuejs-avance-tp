@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
-import type { StatutDemande } from '@/modules/demandes/types'
+import type { StatutDemande } from '@/modules/demandes'
 
 // #region store
 export const usePreferencesStore = defineStore(

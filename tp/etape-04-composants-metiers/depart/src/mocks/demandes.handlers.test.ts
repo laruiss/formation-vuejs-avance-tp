@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import type { Demande } from '@/modules/demandes/types'
+import type { Demande } from '@/modules/demandes'
 import { configurerApiSimulee } from './db'
 import { bearer, connecterAdmin, connecterAgent, json } from './test-outils'
 

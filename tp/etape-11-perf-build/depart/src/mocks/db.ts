@@ -1,6 +1,6 @@
 // Données en mémoire de l'API simulée. Remises à zéro par reinitialiserApiSimulee().
-import type { Utilisateur } from '@/modules/auth/types'
-import type { Demande } from '@/modules/demandes/types'
+import type { Utilisateur } from '@/modules/auth'
+import type { Demande } from '@/modules/demandes'
 
 /** Comptes de test : à communiquer aux participants. */
 export const COMPTES_DE_TEST = [

@@ -1,6 +1,6 @@
 import { http, HttpResponse } from 'msw/http'
-import type { Utilisateur } from '@/modules/auth/types'
-import { LONGUEUR_MAX_COMMENTAIRE, type Commentaire, type NouveauCommentaire } from '@/modules/commentaires/types'
+import type { Utilisateur } from '@/modules/auth'
+import { LONGUEUR_MAX_COMMENTAIRE, type Commentaire, type NouveauCommentaire } from '@/modules/commentaires'
 import { db } from './db'
 import { simuler, utilisateurConnecte } from './outils'
 

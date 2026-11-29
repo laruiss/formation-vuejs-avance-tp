@@ -5,7 +5,7 @@ import type { Role, Utilisateur } from './types'
 /**
  * Contrat d'authentification : tout le reste de l'application ne dépend QUE de cette interface.
  * Au jour 1 : une implémentation provisoire. Au jour 4 : une implémentation « maison »,
- * puis une implémentation vue-auth3, interchangeables.
+ * puis éventuellement une bibliothèque : des implémentations interchangeables.
  */
 export interface ContratAuth {
   /** En lecture seule : seules connexion() et deconnexion() le modifient. */

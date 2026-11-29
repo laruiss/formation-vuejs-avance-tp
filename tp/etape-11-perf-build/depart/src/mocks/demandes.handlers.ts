@@ -1,5 +1,5 @@
 import { http, HttpResponse } from 'msw/http'
-import type { CategorieDemande, Demande, NouvelleDemande, StatutDemande } from '@/modules/demandes/types'
+import type { CategorieDemande, Demande, NouvelleDemande, StatutDemande } from '@/modules/demandes'
 import { db } from './db'
 import { simuler, utilisateurConnecte } from './outils'
 
