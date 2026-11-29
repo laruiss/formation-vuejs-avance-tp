@@ -15,28 +15,32 @@ Une seule fois, à la racine du dépôt :
 npm install
 ```
 
-Puis, pour chaque exercice, depuis la racine :
+Puis, pour chaque exercice, depuis la racine, avec le numéro de l'étape :
 
 ```bash
-npm run dev     -w tp/<étape>/depart   # l'application
-npm run test:ui -w tp/<étape>/depart   # les tests, dans l'interface web de Vitest
+npm run dev:03     # l'application de l'étape 03
+npm run test:03    # ses tests, dans l'interface web de Vitest (adresse affichée dans le terminal)
 ```
+
+Gardez deux terminaux ouverts : un pour `dev`, un pour `test`. Les commandes longues des slides (`npm run test:ui -w tp/<étape>/depart`) font exactement la même chose.
 
 ## Les étapes
 
-| Jour | Dossier | Sujet |
-| --- | --- | --- |
-| 1 | `tp/etape-01-architecture/depart` | modules, composable, store Pinia, contrat d'authentification |
-| 2 | `tp/etape-02-dsfr-base/depart` | VueDsfr, thème et tokens, premiers écrans, accessibilité |
-| 3 | `tp/etape-03-navigation/depart` | en-tête, menu, pied de page, fil d'Ariane, tuiles |
-| 3 | `tp/etape-04-composants-metiers/depart` | composants métiers, composant générique, mode sombre |
-| 3 | `tp/etape-05-formulaires-regle/depart` | formulaire avec RegleJS |
-| 3 | `tp/etape-06-chargement-retours/depart` | chargement, erreurs, annonces |
-| 4 | `tp/etape-07-auth-maison/depart` | authentification maison |
-| 4 | `tp/etape-08-auth-vue-auth3/depart` ou `tp/etape-08-auth-ky/depart` | la même authentification avec une bibliothèque (le formateur indique laquelle) |
-| 5 | `tp/etape-09-tests/depart` | tests de composants et de composables |
-| 5 | `tp/etape-10-audit-rgaa/depart` | audit d'accessibilité (grille `AUDIT.md`) |
-| 5 | `tp/etape-11-perf-build/depart` | performance, build, image Docker |
-| 5 | `tp/projet-final/depart` | projet final : des commentaires sur une demande (énoncé dans son `README.md`) |
+| Jour | Scripts | Dossier | Sujet |
+| --- | --- | --- | --- |
+| 1 | `dev:01` | `tp/etape-01-architecture/depart` | modules, composable, store Pinia, contrat d'authentification |
+| 2 | `dev:02` | `tp/etape-02-dsfr-base/depart` | VueDsfr, thème et tokens, premiers écrans, accessibilité |
+| 3 | `dev:03` | `tp/etape-03-navigation/depart` | en-tête, menu, pied de page, fil d'Ariane, tuiles |
+| 3 | `dev:04` | `tp/etape-04-composants-metiers/depart` | composants métiers, composant générique, mode sombre |
+| 3 | `dev:05` | `tp/etape-05-formulaires-regle/depart` | formulaire avec RegleJS |
+| 3 | `dev:06` | `tp/etape-06-chargement-retours/depart` | chargement, erreurs, annonces |
+| 4 | `dev:07` | `tp/etape-07-auth-maison/depart` | authentification maison |
+| 4 | `dev:08-vue-auth3` ou `dev:08-ky` | `tp/etape-08-auth-vue-auth3/depart` ou `tp/etape-08-auth-ky/depart` | la même authentification avec une bibliothèque (le formateur indique laquelle) |
+| 5 | `dev:09` | `tp/etape-09-tests/depart` | tests de composants et de composables |
+| 5 | `dev:10` | `tp/etape-10-audit-rgaa/depart` | audit d'accessibilité (grille `AUDIT.md`) |
+| 5 | `dev:11` | `tp/etape-11-perf-build/depart` | performance, build, image Docker |
+| 5 | `dev:projet-final` | `tp/projet-final/depart` | projet final : des commentaires sur une demande (énoncé dans son `README.md`) |
+
+Pour les tests, remplacez `dev:` par `test:` (par exemple `test:08-ky`).
 
 Chaque étape repart de la solution de la précédente : si vous n'avez pas fini un exercice, passez simplement au dossier suivant.

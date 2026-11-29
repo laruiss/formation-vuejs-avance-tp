@@ -25,6 +25,8 @@ npm run test:ui    -w tp/etape-01-architecture/depart                  # interfa
 
 Gardez deux terminaux ouverts : un pour `npm run dev`, un pour `npm run test:watch`.
 
+Raccourcis depuis la racine, avec le numéro de l'étape : `npm run dev:03` et `npm run test:03` (interface web de Vitest). Pour l'étape 08 : `dev:08-vue-auth3` ou `dev:08-ky` ; pour le projet final : `dev:projet-final`.
+
 L'adresse de l'application s'affiche dans le terminal (`Local: http://localhost:5173/`). Si une autre application occupe déjà ce port, Vite prend le suivant (5174…). Fiez-vous à l'adresse affichée.
 
 Vous travaillez dans `tp/<étape>/depart/src`. La solution d'une étape est donnée par le dossier `depart` de l'étape suivante.
