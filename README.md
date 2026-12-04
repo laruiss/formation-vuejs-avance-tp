@@ -46,3 +46,7 @@ L'énoncé de chaque étape est dans le `README.md` de son dossier, et dans l'ap
 Pour les tests, remplacez `dev:` par `test:` (par exemple `test:08-ky`).
 
 Chaque étape repart de la solution de la précédente : si vous n'avez pas fini un exercice, passez simplement au dossier suivant.
+
+## Une vraie API (facultatif)
+
+Les étapes utilisent une API simulée dans le navigateur (MSW). Le dossier `api/` contient un vrai serveur REST (Fastify) avec le même contrat : `npm run api` le lance sur `http://127.0.0.1:3000/api`. Pour y brancher une étape, voir [`api/README.md`](api/README.md).

@@ -1,0 +1,19 @@
+{
+  "name": "api",
+  "private": true,
+  "description": "Serveur REST Fastify qui implémente le contrat de l'API simulée (MSW) du fil rouge « Gestion de demandes »",
+  "type": "module",
+  "scripts": {
+    "start": "node src/serveur.ts",
+    "dev": "node --watch src/serveur.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fastify": "^5.12.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "~6.0.3"
+  }
+}
