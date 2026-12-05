@@ -29,21 +29,47 @@ Raccourcis depuis la racine, avec le numéro de l'étape : `npm run dev:03` et `
 
 L'adresse de l'application s'affiche dans le terminal (`Local: http://localhost:5173/`). Si une autre application occupe déjà ce port, Vite prend le suivant (5174…). Fiez-vous à l'adresse affichée.
 
-L'énoncé de l'étape est dans `tp/<étape>/depart/README.md`, et dans l'application, derrière le bouton « Énoncé » en bas à droite. Vous travaillez dans `tp/<étape>/depart/src`. La solution d'une étape est donnée par le dossier `depart` de l'étape suivante.
+L'énoncé de l'étape est dans `tp/<étape>/depart/README.md`, et dans l'application, derrière le bouton « Énoncé » en bas à droite. Vous travaillez dans `tp/<étape>/depart/src`. La solution d'une étape est dans `tp/<étape>/corrige` ; pour la lancer, ajoutez `-corrige` au raccourci (`npm run dev:03-corrige`, `npm run test:03-corrige`).
 
 ### Si vous prenez du retard
 
-Chaque étape repart de la solution de l'étape précédente. Vous pouvez donc toujours lancer le `depart` de l'étape suivante, même si vous n'avez pas fini la vôtre. Pour garder votre travail, copiez d'abord votre dossier :
+Chaque étape repart de la solution de l'étape précédente. Vous pouvez donc toujours lancer le `depart` de l'étape suivante, même si vous n'avez pas fini la vôtre : votre travail reste dans le dossier de votre étape, rien n'est écrasé.
+
+Pour le garder à l'abri, travaillez sur votre propre branche Git. Créez-la une fois, au début de la formation :
 
 ```bash
-cp -r tp/etape-03-navigation/depart tp/etape-03-navigation/mon-travail
+git switch -c mon-travail
 ```
 
-Pour voir ce que l'exercice attendait, comparez avec le départ de l'étape suivante (qui contient aussi les fichiers préparés pour son propre exercice) :
+Si vous avez téléchargé le dépôt en ZIP depuis GitHub (au lieu de le cloner), le dossier n'est pas encore un dépôt Git. Initialisez-le d'abord, à la racine, puis créez votre branche comme ci-dessus :
 
 ```bash
-diff -r tp/etape-03-navigation/depart/src tp/etape-04-composants-metiers/depart/src
+git init -b main
+git add .
+git commit -m "Points de départ"
 ```
+
+Puis commitez à la fin de chaque étape :
+
+```bash
+git add tp/etape-03-navigation
+git commit -m "Étape 03 : mon travail"
+```
+
+Pour voir ce que vous avez modifié, puis ce que l'exercice attendait :
+
+```bash
+git diff main -- tp/etape-03-navigation/depart                                  # vos modifications
+git diff --no-index tp/etape-03-navigation/depart/src tp/etape-03-navigation/corrige/src   # l'écart avec le corrigé
+```
+
+Si le formateur publie une mise à jour du dépôt pendant la formation, récupérez-la sans perdre votre travail :
+
+```bash
+git switch main && git pull && git switch mon-travail && git merge main
+```
+
+Ces commandes ne fonctionnent que si vous avez cloné le dépôt. Avec un ZIP, téléchargez la nouvelle version dans un autre dossier.
 
 ## Comptes de test
 

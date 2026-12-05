@@ -1,0 +1,4 @@
+# Seuls nginx.conf et dist/ entrent dans l'image.
+*
+!nginx.conf
+!dist/

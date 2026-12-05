@@ -1,6 +1,6 @@
 # Formation Vue.js 3 avancé : travaux pratiques
 
-Points de départ des exercices de la formation : une application interne, « Gestion de demandes », construite étape par étape pendant les cinq jours. Le mode d'emploi détaillé (commandes, comptes de test, API simulée) est dans [`tp/README.md`](tp/README.md).
+Points de départ et corrigés des exercices de la formation : une application interne, « Gestion de demandes », construite étape par étape pendant les cinq jours. Le mode d'emploi détaillé (commandes, comptes de test, API simulée) est dans [`tp/README.md`](tp/README.md).
 
 ## Prérequis
 
@@ -46,6 +46,10 @@ L'énoncé de chaque étape est dans le `README.md` de son dossier, et dans l'ap
 Pour les tests, remplacez `dev:` par `test:` (par exemple `test:08-ky`).
 
 Chaque étape repart de la solution de la précédente : si vous n'avez pas fini un exercice, passez simplement au dossier suivant.
+
+## Les corrigés
+
+La solution de chaque étape est dans le dossier `corrige` voisin de son `depart` (par exemple `tp/etape-03-navigation/corrige`). Pour la lancer, ajoutez `-corrige` au script : `npm run dev:03-corrige`, `npm run test:08-ky-corrige`, `npm run dev:projet-final-corrige`. Le socle commun à toutes les étapes est dans `tp/etape-00-socle/corrige` (`dev:00-corrige`).
 
 ## Une vraie API (facultatif)
 
